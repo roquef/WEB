@@ -1,0 +1,15 @@
+body {
+	background-image: url(IMAGENES/FONDO.png);
+	<img src="file:///C|/Users/PC - OS/Downloads/SITIO WEB ASESORIA CONT/IMAGENES/LOGO.JPG" width="510" height="497" />
+}
+.Estilo1 {font-size: 24px}
+.Estilo2 {	font-family: "Times New Roman", Times, serif;
+	font-weight: bold;
+	font-size: 36px;
+}
+.Estilo3 {font-size: 24px; font-weight: bold; }
+.Estilo4 {
+	font-size: 36px;
+	font-weight: bold;
+}
+.Estilo6 {color: #FFFFFF}
